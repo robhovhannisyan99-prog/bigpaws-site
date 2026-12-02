@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef3f1">
+  <title>Mom’s walk &amp; run · Big Paws Bear Studio</title>
+  <link rel="stylesheet" href="review.css">
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <header><span class="brand">Big Paws</span><span class="studio">Bear Studio</span></header>
+  <main>
+    <div class="topline"><h1>Mom’s walk &amp; run</h1>
+      <div class="segments gaits" role="group" aria-label="Gait">
+        <button data-gait="walk" aria-pressed="true">Walk</button>
+        <button data-gait="run" aria-pressed="false">Run</button>
+      </div>
+    </div>
+    <div class="layout">
+      <section class="player" aria-label="Animation player">
+        <div class="screen" id="screen"><video muted playsinline loop preload="metadata" poster="media/walk-side.jpg" aria-label="Mom walking, side view"></video></div>
+        <div class="transport">
+          <div class="playrow"><button id="play" class="primary" type="button">Play</button>
+            <div class="step"><button id="prev" title="Previous frame" aria-label="Previous frame">−1</button><button id="next" title="Next frame" aria-label="Next frame">+1</button></div>
+            <label class="speed">Speed <select id="speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select></label>
+          </div>
+          <div class="scrub"><input id="frame" aria-label="Animation frame" type="range" min="1" max="40" value="1" step="1"><output id="number" for="frame">01 / 40</output></div>
+        </div>
+        <div class="views" role="group" aria-label="Camera view"><span>View</span><button data-view="side" aria-pressed="true">Side</button><button data-view="three-quarter" aria-pressed="false">Three-quarter</button><button data-view="front" aria-pressed="false">Front</button></div>
+        <p id="error" role="alert" hidden></p>
+      </section>
+      <aside>
+        <h2 id="takeName">Walk v2</h2><p id="timing" class="timing"></p>
+        <p id="description"></p>
+        <h3>Paw contacts</h3>
+        <div id="contacts" aria-label="Authored contact intervals in frames"></div>
+        <p class="legend"><i></i> Planted <b></b> Current frame</p>
+        <h3>Jump to a pose</h3><div id="beats" class="beats"></div>
+      </aside>
+    </div>
+    <details><summary>Reference &amp; timing</summary><p id="reference"></p></details>
+    <noscript><p>Open the side-view films directly. <a href="media/walk-side.mp4">Walk</a> · <a href="media/run-side.mp4">Run</a></p></noscript>
+  </main>
+</body></html>
