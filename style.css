@@ -983,8 +983,9 @@ header.site-header.floating {
 }
 
 .fish-art {
-  width: 96px;
-  height: 54px;
+  width: 112px;
+  height: 60px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -1651,31 +1652,31 @@ footer.site-footer {
     display: none;
   }
 
-  /* HERO OPTION A ON PHONE: Google Play button visible above the fold without scrolling */
+  /* HERO OPTION A ON PHONE: compact, Google Play button visible above the fold */
   .hero {
     min-height: auto;
     display: block;
-    padding-bottom: 42px;
+    padding-bottom: 32px;
   }
   .hero-picture,
   .hero-art {
     position: relative;
     display: block;
     width: 100%;
-    height: 256px;
+    height: 210px;
   }
   .hero-art {
     object-position: 24% 44%;
   }
   .hero-shade {
-    height: 256px;
+    height: 210px;
     bottom: auto;
     background:
-      linear-gradient(180deg, rgba(7, 28, 63, 0.48) 0%, rgba(7, 28, 63, 0) 28%, rgba(7, 28, 63, 0) 66%, var(--deep) 100%);
+      linear-gradient(180deg, rgba(7, 28, 63, 0.48) 0%, rgba(7, 28, 63, 0) 28%, rgba(7, 28, 63, 0) 64%, var(--deep) 100%);
   }
   .hero-inner {
-    padding: 0 18px 8px;
-    margin-top: -34px;
+    padding: 0 18px 4px;
+    margin-top: -28px;
     justify-content: center;
   }
   .hero-copy {
@@ -1683,20 +1684,20 @@ footer.site-footer {
     max-width: 380px;
   }
   .hero-wordmark {
-    width: 216px;
-    margin: 0 auto 6px;
+    width: 196px;
+    margin: 0 auto 4px;
   }
   .hero-eyebrow {
     display: none;
   }
   .hero h1 {
-    font-size: 33px;
-    margin-bottom: 8px;
+    font-size: 31px;
+    margin-bottom: 6px;
   }
   .hero-lead {
-    font-size: 15.5px;
-    line-height: 1.42;
-    margin: 0 auto 8px;
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0 auto 6px;
   }
   .hero-actions {
     justify-content: center;
@@ -1705,19 +1706,115 @@ footer.site-footer {
     margin-left: 0;
   }
   .hero .play-badge img {
-    height: 74px;
+    height: 70px;
   }
   .hero .btn-pill {
     display: none;
   }
   .hero-facts {
     justify-content: center;
-    font-size: 13.5px;
+    font-size: 13px;
     gap: 8px;
     margin-top: 2px;
   }
   .hero-ice-ledge svg {
-    height: 32px;
+    height: 24px;
+  }
+
+  /* Compact phone sections: tighten vertical padding & avoid near-empty screens */
+  .section-intro {
+    font-size: 16.5px;
+    margin-bottom: 20px;
+  }
+  .ice-divider svg {
+    height: 28px;
+  }
+  .paw-trail-strip {
+    padding: 2px 0 0;
+    gap: 14px;
+  }
+  .section-trailer {
+    padding: 24px 0 36px;
+  }
+  .section-trailer .section-intro {
+    margin-bottom: 18px;
+  }
+  .section-story {
+    padding: 36px 0 42px;
+  }
+  .story-header {
+    margin-bottom: 24px;
+  }
+  .story-moments {
+    gap: 28px;
+  }
+  .story-beat {
+    gap: 14px;
+  }
+  .story-art.portrait-pair {
+    max-width: 260px;
+  }
+  .section-play {
+    padding: 38px 0 36px;
+  }
+  .play-steps {
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  .play-row {
+    gap: 16px;
+  }
+  .cub-tricks {
+    padding: 20px 18px;
+  }
+  .tricks-grid {
+    gap: 14px;
+  }
+  .section-icetoy {
+    padding: 34px 0 38px;
+  }
+  .icetoy-header {
+    margin-bottom: 12px;
+  }
+  .icetoy-controls {
+    margin-bottom: 12px;
+  }
+  .section-fish,
+  .section-dangers,
+  .section-journey,
+  .section-drift,
+  .section-parents,
+  .section-faq,
+  .section-final-cta {
+    padding: 38px 0;
+  }
+  .air-bonus-banner {
+    margin-bottom: 18px;
+    font-size: 15px;
+    padding: 8px 14px;
+  }
+  .fish-ledger {
+    gap: 14px;
+  }
+  .fish-entry {
+    padding: 16px 16px 14px;
+  }
+  .dangers-showcase {
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+  .danger-body {
+    padding: 14px 16px 16px;
+  }
+  .parents-grid {
+    gap: 20px;
+  }
+  .parents-painting {
+    max-width: 260px;
+  }
+  .final-wordmark {
+    width: 210px;
+    margin-bottom: 10px;
   }
 
   .dangers-showcase,
@@ -1727,19 +1824,19 @@ footer.site-footer {
   }
 
   .trailer-play-pill {
-    padding: 10px 18px 10px 12px;
+    padding: 8px 16px 8px 10px;
     gap: 10px;
-    min-height: 54px;
+    min-height: 48px;
   }
   .play-circle {
-    width: 38px;
-    height: 38px;
+    width: 34px;
+    height: 34px;
   }
   .play-label strong {
-    font-size: 15.5px;
+    font-size: 15px;
   }
   .play-label span {
-    font-size: 12px;
+    font-size: 11.5px;
   }
 
   .doc {
@@ -1754,6 +1851,32 @@ footer.site-footer {
   .facts th {
     padding-bottom: 2px;
     border-bottom: 0;
+  }
+}
+
+/* Compact trailer button on phones under 480px wide (>= 44px tap target, never dominates) */
+@media (max-width: 480px) {
+  .trailer-play-pill {
+    padding: 5px 14px 5px 7px;
+    gap: 8px;
+    min-height: 44px;
+    border-width: 2px;
+    white-space: nowrap;
+  }
+  .play-circle {
+    width: 28px;
+    height: 28px;
+  }
+  .play-circle svg {
+    width: 13px;
+    height: 13px;
+  }
+  .play-label strong {
+    font-size: 13.5px;
+    line-height: 1.15;
+  }
+  .play-label span {
+    display: none;
   }
 }
 
