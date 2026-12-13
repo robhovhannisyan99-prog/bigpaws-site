@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://robhovhannisyan99-prog.github.io/bigpaws-site/sitemap.xml
+Sitemap: https://bigpawsgame.com/sitemap.xml
